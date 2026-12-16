@@ -208,6 +208,7 @@ async function createMarFile(
       // The mar output location
       windowsPathToUnix(DIST_DIR),
       windowsPathToUnix(binary),
+      config.binaryName,
     ],
     cwd: ENGINE_DIR,
     env: {
