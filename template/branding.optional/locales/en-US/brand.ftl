@@ -18,6 +18,7 @@
 
 -brand-shorter-name = ${brandShorterName}
 -brand-short-name = ${brandShortName}
+-brand-shortcut-name = ${brandShortName}
 -brand-full-name = ${brandFullName}
 # This brand name can be used in messages where the product name needs to
 # remain unchanged across different versions (Nightly, Beta, etc.).
